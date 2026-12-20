@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Tunes — Original Recordings | No Anchors</title>
+  <meta name="description" content="Stream original guitar tunes, blues, rock, and instrumental MP3 tracks written and recorded on No Anchors." />
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
+  <meta name="theme-color" content="#090b0f" />
+  <link rel="canonical" href="https://noanchors.org/music.html" />
+  <link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg" />
+
+  <!-- Open Graph / Social Sharing -->
+  <meta property="og:type" content="music.playlist" />
+  <meta property="og:locale" content="en_US" />
+  <meta property="og:locale:alternate" content="es_ES" />
+  <meta property="og:site_name" content="No Anchors" />
+  <meta property="og:title" content="My Tunes — Original Recordings | No Anchors" />
+  <meta property="og:description" content="Listen to 51 original tracks written and recorded over the years — straight from the studio, free to stream." />
+  <meta property="og:url" content="https://noanchors.org/music.html" />
+  <meta property="og:image" content="https://noanchors.org/assets/img/music-obxguitar.jpg" />
+  <meta property="og:image:alt" content="Guitar on the Outer Banks — No Anchors My Tunes" />
+
+  <!-- Twitter / X Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="My Tunes — Original Recordings | No Anchors" />
+  <meta name="twitter:description" content="Stream 51 original tunes and guitar recordings free on No Anchors." />
+  <meta name="twitter:image" content="https://noanchors.org/assets/img/music-obxguitar.jpg" />
+
+  <!-- Structured Data (JSON-LD MusicPlaylist) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "MusicPlaylist",
+    "name": "No Anchors — My Tunes",
+    "url": "https://noanchors.org/music.html",
+    "numTracks": 51,
+    "description": "Original guitar, blues, rock, and instrumental MP3 tracks written and recorded for No Anchors."
+  }
+  </script>
+
+  <link rel="stylesheet" href="assets/css/styles.css?v=1.3.0" />
+</head>
+<body data-page="music" data-i18n-page="music">
+  <div id="site-header"></div>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <p class="section-kicker" data-i18n="hero.kicker">Original Recordings</p>
+        <h1 data-i18n-html="hero.h1"><span class="accent">M</span>Y <span class="accent">T</span>UNES</h1>
+        <p data-i18n="hero.desc">
+          Original tunes written and recorded over the years. Pick any track below to listen right in your browser, shuffle the whole catalog, or download your favorites.
+        </p>
+      </div>
+    </section>
+
+    <section class="section" style="padding-top:2.75rem;">
+      <div class="container">
+        <!-- Now Playing Studio Deck -->
+        <div class="music-deck" id="music-deck">
+          <div class="music-art">
+            <img src="assets/img/music-obxguitar.jpg" alt="No Anchors Music artwork" />
+            <div class="eq-bars" id="eq-bars" aria-hidden="true">
+              <span></span><span></span><span></span><span></span>
+            </div>
+          </div>
+
+          <div class="music-controls-wrap">
+            <div class="music-now-meta">
+              <span class="prose-tag" data-i18n="deck.nowPlaying">Now Playing</span>
+              <span id="track-counter">51 tracks ready</span>
+            </div>
+            <h2 id="now-playing-title">Select a track to start listening</h2>
+
+            <audio id="audio-player" controls preload="none"></audio>
+
+            <div class="deck-buttons">
+              <button type="button" class="btn btn-ghost" id="btn-prev" aria-label="Previous track" data-i18n-aria="deck.prevAria" data-i18n-html="deck.prev">&larr; Prev</button>
+              <button type="button" class="btn btn-primary" id="btn-play">Play</button>
+              <button type="button" class="btn btn-ghost" id="btn-next" aria-label="Next track" data-i18n-aria="deck.nextAria" data-i18n-html="deck.next">Next &rarr;</button>
+              <button type="button" class="btn btn-ghost" id="btn-shuffle" aria-pressed="false">Shuffle: Off</button>
+              <a href="#" class="btn btn-ghost" id="btn-download" download target="_blank" rel="noopener" style="margin-left:auto;display:none;">Download MP3</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Search & Tracklist -->
+        <div class="toolbar" style="margin-top:2.25rem;">
+          <div style="font-family:var(--font-display);color:var(--text-muted);" id="music-count-label">
+            Showing 51 original tracks
+          </div>
+          <input type="search" id="music-search" class="search-input" placeholder="Search songs..." data-i18n-placeholder="deck.searchPh" aria-label="Search songs" data-i18n-aria="deck.searchAria" />
+        </div>
+
+        <div class="track-list" id="track-list" role="list"></div>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+
+  <script src="assets/data/site-data.js?v=202612160600"></script>
+  <script src="assets/js/i18n-pages.js?v=1.0.0"></script>
+  <script src="assets/js/i18n.js?v=1.0.0"></script>
+  <script src="assets/js/layout.js?v=1.1.0"></script>
+  <script src="assets/js/main.js?v=1.2.0"></script>
+</body>
+</html>

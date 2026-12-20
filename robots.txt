@@ -1,0 +1,7 @@
+# No Anchors — Search Engine Crawling Rules
+
+User-agent: *
+Allow: /
+Disallow: /private.html
+
+Sitemap: https://noanchors.org/sitemap.xml

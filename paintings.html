@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Oil Paintings — Original Canvas Works | No Anchors</title>
+  <meta name="description" content="Original oil paintings on canvas on No Anchors — gallery archive with medium, dimensions, and full-screen viewing." />
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
+  <meta name="theme-color" content="#090b0f" />
+  <link rel="canonical" href="https://noanchors.org/paintings.html" />
+  <link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg" />
+
+  <!-- Open Graph / Social Sharing -->
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="en_US" />
+  <meta property="og:locale:alternate" content="es_ES" />
+  <meta property="og:site_name" content="No Anchors" />
+  <meta property="og:title" content="My Oil Paintings — Original Canvas Works | No Anchors" />
+  <meta property="og:description" content="Original oil paintings and studio studies on No Anchors." />
+  <meta property="og:url" content="https://noanchors.org/paintings.html" />
+  <meta property="og:image" content="https://noanchors.org/assets/img/paintings/img-6490.jpg" />
+  <meta property="og:image:alt" content="My Oil Paintings showcase — No Anchors" />
+
+  <!-- Twitter / X Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="My Oil Paintings — Original Canvas Works | No Anchors" />
+  <meta name="twitter:description" content="Original oil paintings and studio studies on No Anchors." />
+  <meta name="twitter:image" content="https://noanchors.org/assets/img/paintings/img-6490.jpg" />
+
+  <!-- Structured Data (JSON-LD ImageGallery) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ImageGallery",
+    "name": "No Anchors — My Oil Paintings",
+    "url": "https://noanchors.org/paintings.html",
+    "description": "Original oil paintings on canvas on No Anchors.",
+    "inLanguage": ["en-US", "es"]
+  }
+  </script>
+
+  <link rel="stylesheet" href="assets/css/styles.css?v=1.3.0" />
+</head>
+<body data-page="paintings" data-i18n-page="paintings">
+  <div id="site-header"></div>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <p class="section-kicker" data-i18n="hero.kicker">Studio Archive</p>
+        <h1 data-i18n-html="hero.h1"><span class="accent">M</span>Y <span class="accent">O</span>IL <span class="accent">P</span>AINTINGS</h1>
+        <p data-i18n="hero.desc">
+          Original oil works and canvas studies. Click any painting to inspect brushwork up close in full-screen mode.
+        </p>
+      </div>
+    </section>
+
+    <section class="section" style="padding-top:3rem;">
+      <div class="container">
+        <div class="paintings-grid" id="paintings-grid"></div>
+
+        <div class="info-banner" style="margin-top:2.5rem;background:rgba(225,29,46,0.08);border-color:rgba(225,29,46,0.28);">
+          <div>
+            <h3 style="margin:0 0 0.35rem;font-family:var(--font-display);font-size:1.2rem;font-weight:500;" data-i18n-html="banner.title">
+              Studio Archive &mdash; More Canvases Coming
+            </h3>
+            <p style="margin:0;color:var(--text-muted);max-width:68ch;font-size:0.94rem;" data-i18n="banner.desc">
+              Every work shown here is an original oil painting from the No Anchors archive. More pieces will be added as additional canvases are photographed.
+            </p>
+          </div>
+          <a href="gallery.html" class="btn btn-ghost" data-i18n-html="banner.cta">View Photo Gallery &rarr;</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Full-Screen Lightbox -->
+  <div class="modal-backdrop" id="painting-lightbox" role="dialog" aria-modal="true" aria-label="Painting viewer" data-i18n-aria="lb.aria">
+    <div class="lightbox-content">
+      <button type="button" class="modal-close" id="plb-close" style="position:fixed;top:1.25rem;right:1.25rem;" aria-label="Close lightbox" data-i18n-aria="lb.closeAria">&times;</button>
+      <div class="lightbox-stage">
+        <button type="button" class="lb-nav lb-prev" id="plb-prev" aria-label="Previous painting" data-i18n-aria="lb.prevAria">&#8249;</button>
+        <img id="plb-img" src="" alt="" />
+        <button type="button" class="lb-nav lb-next" id="plb-next" aria-label="Next painting" data-i18n-aria="lb.nextAria">&#8250;</button>
+      </div>
+      <div class="lightbox-meta">
+        <h3 id="plb-title"></h3>
+        <p id="plb-meta" style="font-family:var(--font-display);font-size:0.86rem;letter-spacing:0.06em;color:#fda4af;margin-top:0.2rem;"></p>
+        <p id="plb-notes"></p>
+      </div>
+    </div>
+  </div>
+
+  <div id="site-footer"></div>
+
+  <script src="assets/data/site-data.js?v=202612160600"></script>
+  <script src="assets/js/i18n-pages.js?v=1.0.0"></script>
+  <script src="assets/js/i18n.js?v=1.0.0"></script>
+  <script src="assets/js/layout.js?v=1.1.0"></script>
+  <script src="assets/js/main.js?v=1.2.0"></script>
+</body>
+</html>

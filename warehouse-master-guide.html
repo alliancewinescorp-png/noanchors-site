@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Warehouse_Master User Guide — Setup, UPC/QR Scanners &amp; QuickBooks/TurboTax | No Anchors</title>
+  <meta name="description" content="Complete step-by-step instructions for Warehouse_Master: installation, daily wholesale workflow, connecting USB/Bluetooth/Serial/TCP UPC &amp; 2D QR code scanners, and exporting to QuickBooks Desktop (.IIF), QuickBooks Online (.CSV), and TurboTax / IRS Form 1125-A." />
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
+  <meta name="theme-color" content="#090b0f" />
+  <link rel="canonical" href="https://noanchors.org/warehouse-master-guide.html" />
+  <link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg" />
+  <link rel="stylesheet" href="assets/css/styles.css?v=1.3.0" />
+  <style>
+    .guide-grid { display: grid; gap: 2rem; max-width: 1080px; margin: 0 auto; }
+    .guide-toc { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 0.75rem; margin-top: 1.25rem; }
+    .guide-toc a {
+      display: block; padding: 0.75rem 1rem; border-radius: 10px;
+      border: 1px solid var(--border); background: rgba(9, 11, 15, 0.6);
+      color: var(--tech); font-weight: 600; font-size: 0.9rem; text-decoration: none;
+    }
+    .guide-toc a:hover { border-color: var(--tech); background: rgba(56, 189, 248, 0.12); }
+    .guide-table { width: 100%; border-collapse: collapse; margin: 1rem 0; font-size: 0.9rem; }
+    .guide-table th, .guide-table td { border: 1px solid var(--border); padding: 0.65rem 0.8rem; text-align: left; vertical-align: top; }
+    .guide-table th { background: rgba(9, 11, 15, 0.85); color: #80ffff; }
+    .guide-pre {
+      margin: 0.75rem 0 0; padding: 0.85rem 1rem; border-radius: 10px;
+      background: rgba(9, 11, 15, 0.88); border: 1px solid var(--border);
+      overflow-x: auto; font-size: 0.82rem; color: #e0f2fe;
+    }
+    .guide-note {
+      margin-top: 1rem; padding: 0.85rem 1rem; border-radius: 10px;
+      border-left: 4px solid #0ba87c; background: rgba(11, 168, 124, 0.1);
+      font-size: 0.92rem;
+    }
+    .guide-warn {
+      margin-top: 1rem; padding: 0.85rem 1rem; border-radius: 10px;
+      border-left: 4px solid #f5b942; background: rgba(245, 185, 66, 0.1);
+      font-size: 0.92rem;
+    }
+    @media print {
+      #site-header, #site-footer, .no-print { display: none !important; }
+      body { background: #fff !important; color: #111 !important; }
+      .glass-panel { background: #fff !important; border: 1px solid #bbb !important; box-shadow: none !important; color: #111 !important; }
+      h1, h2, h3, p, li, th, td { color: #111 !important; }
+    }
+  </style>
+</head>
+<body data-page="apps" data-i18n-page="warehouse-master-guide">
+  <div id="site-header"></div>
+
+  <main>
+    <section class="page-hero tech-hero">
+      <div class="container">
+        <p class="section-kicker tech" data-i18n-html="hero.kicker">Warehouse_Master v1.0.0 &bull; Documentation</p>
+        <h1 data-i18n-html="hero.h1"><span class="accent">U</span>SER <span class="accent">G</span>UIDE &amp; <span class="accent">I</span>NTEGRATIONS</h1>
+        <p data-i18n-html="hero.desc">
+          Step-by-step instructions for initial setup, daily warehouse &amp; invoicing workflows, connecting <strong>UPC / 2D QR code scanners</strong>, and exporting to <strong>Intuit QuickBooks</strong> and <strong>TurboTax / US Federal Tax Filing</strong>.
+        </p>
+        <div class="cta-row no-print" style="margin-top:1.35rem;">
+          <a href="warehouse-master.html" class="btn btn-ghost" data-i18n-html="hero.back">&larr; Back to Warehouse_Master</a>
+          <button type="button" class="btn btn-tech" onclick="window.print()" data-i18n="hero.print">Print / Save Guide as PDF</button>
+        </div>
+        <div class="guide-toc no-print">
+          <a href="#setup" data-i18n="toc.1">1. Install &amp; Setup</a>
+          <a href="#workflow" data-i18n="toc.2">2. Daily Workflow</a>
+          <a href="#scanners" data-i18n="toc.3">3. UPC &amp; QR Scanners</a>
+          <a href="#quickbooks-tax" data-i18n="toc.4">4. QuickBooks &amp; TurboTax</a>
+          <a href="#backups" data-i18n="toc.5">5. Backups &amp; Themes</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" style="padding-top:2.5rem;">
+      <div class="container guide-grid">
+
+        <!-- 1. SETUP -->
+        <article class="glass-panel" id="setup">
+          <p class="section-kicker tech" style="margin-bottom:0.35rem;" data-i18n="s1.kicker">Section 1</p>
+          <h2 style="margin:0 0 1rem;font-family:var(--font-display);font-weight:500;" data-i18n="s1.title">Installation &amp; One-Time Business Setup</h2>
+          <ul class="sera-bullet-list" style="margin-top:0;">
+            <li data-i18n-html="s1.li1"><strong>Install or Unzip:</strong> Run <code>Warehouse-Master-Setup-1.0.0.exe</code> (standard Windows installer with Start Menu &amp; Desktop shortcuts) or unzip <code>Warehouse-Master-1.0.0-win-x64-portable.zip</code> into any folder or USB drive.</li>
+            <li data-i18n-html="s1.li2"><strong>First-Run SmartScreen Notice:</strong> If Windows SmartScreen appears on newly released freeware, click <em>More info</em> &rarr; <em>Run anyway</em>.</li>
+            <li data-i18n-html="s1.li3"><strong>100% Clean Start:</strong> Warehouse_Master starts completely empty (zero pre-filled sample items or fake accounts). On first launch, the one-time <strong>Business Setup Wizard</strong> collects your <strong>Business Name</strong>, <strong>Full Address (Street, City, State/Province, Postal, Country)</strong>, <strong>Phone</strong>, <strong>Email</strong>, optional <strong>Permit(s) / License #</strong>, and <strong>Industry Profile</strong> (<code>General</code> or <code>Beverage_NCABCC</code>).</li>
+            <li data-i18n-html="s1.li4"><strong>Single Database File:</strong> All records live inside <code>Data\WarehouseMaster.db</code> in your app folder (or <code>%LOCALAPPDATA%\Warehouse_Master\Data\WarehouseMaster.db</code> if installed for all users under <code>Program Files</code>).</li>
+          </ul>
+        </article>
+
+        <!-- 2. DAILY WORKFLOW -->
+        <article class="glass-panel" id="workflow">
+          <p class="section-kicker tech" style="margin-bottom:0.35rem;" data-i18n="s2.kicker">Section 2</p>
+          <h2 style="margin:0 0 1rem;font-family:var(--font-display);font-weight:500;" data-i18n="s2.title">Daily Warehouse &amp; Invoicing Workflow</h2>
+          <ul class="sera-bullet-list" style="margin-top:0;">
+            <li data-i18n-html="s2.li1"><strong>Product Catalog:</strong> Add SKUs, UPC/barcodes, Unit Size (<code>750ml</code>, <code>12 oz</code>, <code>1 kg</code>), Pack (units per case/box), Aisle/Slot bin locations, Unit Cost, Freight/Duty, and <strong>Price 1 / Price 2 / Price 3</strong> tiers (with optional <code>.49</code>/<code>.99</code> Auto-Price).</li>
+            <li data-i18n-html="s2.li2"><strong>Customers &amp; Negotiated Pricing:</strong> Store account codes, payment terms, permit/resale IDs, default price tier, and customer-specific negotiated discounts. View any customer&rsquo;s <strong>Last Price Paid</strong> history anytime.</li>
+            <li data-i18n-html="s2.li3"><strong>Smart Invoicing:</strong> Pick or scan items to see all 3 price tiers side-by-side plus automatic <strong>Last Price Paid</strong> reorder highlighting. Apply <code>%</code> or <code>$</code> discounts per item or invoice-wide, add Delivery/Fuel Surcharge, print directly to Windows printers, or open a standalone HTML/PDF invoice. <strong>View / Edit / Void</strong> automatically reconciles inventory.</li>
+            <li data-i18n-html="s2.li4"><strong>Shipment Arrivals (Receiving):</strong> Recall existing SKUs or add new ones on arrival; enter Supplier, Origin, BOL #, Supplier Invoice # + Date + Terms, and variable Logistics Cost (folded into Landed COGS) with automatic supplier price-increase alerts.</li>
+            <li data-i18n-html="s2.li5"><strong>Returns, Multi-Item Transfers &amp; Samples:</strong> Separate Customer Returns (Restock vs. Damaged Write-Off), Multi-Item Warehouse Transfers with required <strong>Authorized By</strong> sign-off, and Samples assigned to a chosen <strong>Sales Associate</strong> or <strong>Customer</strong>.</li>
+            <li data-i18n-html="s2.li6"><strong>Physical Inventory Count Sheets:</strong> Click <strong>Print Inventory Check</strong> to print a landscape count sheet showing <code>SKU | Product | Unit Size | Pack | Bin | Curr (Packs.Fraction) | Actual Count _____</code>.</li>
+          </ul>
+        </article>
+
+        <!-- 3. UPC & QR SCANNERS -->
+        <article class="glass-panel" id="scanners">
+          <p class="section-kicker tech" style="margin-bottom:0.35rem;" data-i18n="s3.kicker">Section 3</p>
+          <h2 style="margin:0 0 1rem;font-family:var(--font-display);font-weight:500;" data-i18n="s3.title">Connecting UPC &amp; 2D QR Code Readers (3 Methods)</h2>
+          <p style="color:var(--text-muted);margin-top:0;" data-i18n-html="s3.intro">No paid plugins or extra drivers required. Test any scanner anytime inside <strong>Settings &rarr; UPC / QR Scanners &rarr; Test Scan Input</strong>.</p>
+
+          <h3 style="color:#80ffff;margin:1.25rem 0 0.5rem;" data-i18n-html="s3.m1">Method 1: USB / Bluetooth Keyboard-Wedge Scanner (Recommended &mdash; Plug &amp; Play)</h3>
+          <ul class="sera-bullet-list" style="margin-top:0;">
+            <li data-i18n-html="s3.m1Li1">Plug in your USB cable/dongle or pair your Bluetooth scanner in Windows <strong>Settings &rarr; Bluetooth &amp; devices</strong>.</li>
+            <li data-i18n-html="s3.m1Li2">Ensure the scanner sends an <strong>Enter (CR/LF)</strong> suffix after each scan (default on nearly all scanners).</li>
+            <li data-i18n-html="s3.m1Li3">Click any <strong>Scan UPC / QR</strong> box in <em>Invoicing</em>, <em>Products</em>, or <em>Warehouse Operations</em> and scan &mdash; items are matched and added immediately.</li>
+          </ul>
+
+          <h3 style="color:#80ffff;margin:1.25rem 0 0.5rem;" data-i18n="s3.m2">Method 2: Serial / USB-COM Port Scanner (Background Scanning)</h3>
+          <ul class="sera-bullet-list" style="margin-top:0;">
+            <li data-i18n-html="s3.m2Li1">Switch your scanner to <strong>USB-COM / Virtual Serial</strong> mode using your scanner&rsquo;s manufacturer setup sheet.</li>
+            <li data-i18n-html="s3.m2Li2">Open Windows <strong>Device Manager &rarr; Ports (COM &amp; LPT)</strong> to check the assigned port (e.g., <code>COM3</code>).</li>
+            <li data-i18n-html="s3.m2Li3">In Warehouse_Master, go to <strong>Settings &rarr; UPC / QR Scanners</strong>, set Mode to <code>SerialCOM</code>, enter your <strong>COM Port</strong> and <strong>Baud</strong> (default <code>9600</code>), and click <strong>CONNECT COM PORT</strong>. Scans now work even when no text box has focus.</li>
+          </ul>
+
+          <h3 style="color:#80ffff;margin:1.25rem 0 0.5rem;" data-i18n-html="s3.m3">Method 3: Local TCP Companion Bridge (<code>127.0.0.1:18765</code>)</h3>
+          <p style="margin:0 0 0.5rem;" data-i18n-html="s3.m3Desc">Turn on <strong>TOGGLE TCP BRIDGE</strong> in <em>Settings &rarr; UPC / QR Scanners</em> to accept newline-terminated scans from webcam decoders, phone companion tools, or scripts:</p>
+          <pre class="guide-pre"><code>$c = New-Object System.Net.Sockets.TcpClient("127.0.0.1", 18765)
+$b = [Text.Encoding]::UTF8.GetBytes("SKU=10020223;QTY=12;LOT=2025;BIN=B2-04`n")
+$c.GetStream().Write($b, 0, $b.Length); $c.Close()</code></pre>
+
+          <h3 style="color:#80ffff;margin:1.25rem 0 0.5rem;" data-i18n="s3.formatsTitle">Supported Barcode &amp; Structured QR Formats</h3>
+          <table class="guide-table">
+            <thead>
+              <tr><th data-i18n="s3.th1">Format</th><th data-i18n="s3.th2">Example</th><th data-i18n="s3.th3">Parsed Fields</th></tr>
+            </thead>
+            <tbody>
+              <tr><td data-i18n-html="s3.td1_1"><strong>Plain UPC / EAN / SKU</strong></td><td><code>071234567891</code></td><td data-i18n="s3.td1_3">Matches product barcode or SKU (Qty = 1)</td></tr>
+              <tr><td data-i18n-html="s3.td2_1"><strong>Key=Value QR</strong></td><td><code>SKU=10020223;QTY=12;LOT=2025;BIN=B2-04</code></td><td data-i18n="s3.td2_3">Code, Quantity, Lot/Vintage, Warehouse Bin</td></tr>
+              <tr><td data-i18n-html="s3.td3_1"><strong>Pipe QR</strong></td><td><code>10010122|LOT-2025A|6|A1-01</code></td><td data-i18n="s3.td3_3">Code | Lot | Qty | Bin</td></tr>
+              <tr><td data-i18n-html="s3.td4_1"><strong>JSON QR</strong></td><td><code>{"sku":"20010500","qty":24,"bin":"C4-02"}</code></td><td><code>sku</code>/<code>upc</code>/<code>code</code>, <code>qty</code>, <code>lot</code>, <code>bin</code></td></tr>
+            </tbody>
+          </table>
+        </article>
+
+        <!-- 4. QUICKBOOKS & TURBOTAX -->
+        <article class="glass-panel" id="quickbooks-tax">
+          <p class="section-kicker tech" style="margin-bottom:0.35rem;" data-i18n="s4.kicker">Section 4</p>
+          <h2 style="margin:0 0 1rem;font-family:var(--font-display);font-weight:500;" data-i18n="s4.title">Intuit QuickBooks &amp; TurboTax / US Federal Tax Exports</h2>
+          <p style="color:var(--text-muted);margin-top:0;" data-i18n-html="s4.intro">Click <strong>TAX &amp; QUICKBOOKS EXPORT</strong> on the Main Dashboard (or open <strong>Reports &rarr; #9. US Federal Tax / TurboTax Summary</strong>), select your date range, and click <strong>RUN REPORT</strong>.</p>
+
+          <h3 style="color:#80ffff;margin:1.25rem 0 0.5rem;" data-i18n-html="s4.aTitle">A. Intuit QuickBooks Desktop (<code>.IIF</code> Journal Import)</h3>
+          <ol class="sera-bullet-list" style="margin-top:0;list-style:decimal;padding-left:1.4rem;">
+            <li data-i18n-html="s4.a1">Click <strong>QB DESKTOP (.IIF)</strong> and save your file.</li>
+            <li data-i18n-html="s4.a2">Back up your QuickBooks Desktop company file first (<code>File &rarr; Back Up Company</code>).</li>
+            <li data-i18n-html="s4.a3">In QuickBooks Desktop, click <strong>File &rarr; Utilities &rarr; Import &rarr; IIF Files</strong> and pick the exported <code>.iif</code> file.</li>
+            <li data-i18n-html="s4.a4">Imports invoices (<code>Accounts Receivable</code>, <code>Sales Revenue</code>, <code>Sales Discounts</code>, <code>Delivery &amp; Fuel Income</code>, <code>Sales Tax Payable</code>) plus matched <code>Cost of Goods Sold</code> / <code>Inventory Asset</code> entries.</li>
+          </ol>
+
+          <h3 style="color:#80ffff;margin:1.25rem 0 0.5rem;" data-i18n-html="s4.bTitle">B. Intuit QuickBooks Online (<code>.CSV</code> Invoice Import)</h3>
+          <ol class="sera-bullet-list" style="margin-top:0;list-style:decimal;padding-left:1.4rem;">
+            <li data-i18n-html="s4.b1">Click <strong>QB ONLINE (.CSV)</strong> and save your file.</li>
+            <li data-i18n-html="s4.b2">In QuickBooks Online, click the <strong>Gear Icon (&#9881;) &rarr; Import Data &rarr; Invoices</strong>.</li>
+            <li data-i18n-html="s4.b3">Upload the CSV &mdash; columns already match QuickBooks Online&rsquo;s native import template (<code>*InvoiceNo</code>, <code>*Customer</code>, <code>*InvoiceDate</code>, <code>*DueDate</code>, <code>Item(Product/Service)</code>, <code>ItemQuantity</code>, <code>ItemRate</code>, <code>*ItemAmount</code>).</li>
+          </ol>
+
+          <div class="guide-warn" data-i18n-html="s4.warn">
+            <strong>Avoid Duplicate Imports:</strong> Export non-overlapping date ranges (monthly, quarterly, or annually) so the same invoices are not imported twice into QuickBooks.
+          </div>
+
+          <h3 style="color:#80ffff;margin:1.25rem 0 0.5rem;" data-i18n="s4.cTitle">C. TurboTax &amp; US Federal Tax Filing (Schedule C / Form 1120 / Form 1125-A COGS)</h3>
+          <p style="margin:0 0 0.65rem;" data-i18n-html="s4.cDesc">TurboTax does not import raw warehouse item ledgers directly &mdash; instead, it either syncs from QuickBooks or takes the exact summarized IRS totals from Warehouse_Master&rsquo;s <strong>TAX PACKET (HTML / PDF)</strong> or <strong>EXPORT CSV</strong>:</p>
+          <table class="guide-table">
+            <thead>
+              <tr><th data-i18n="s4.th1">Warehouse_Master Summary Line</th><th data-i18n="s4.th2">IRS Line Reference</th><th data-i18n="s4.th3">Where to Enter in TurboTax</th></tr>
+            </thead>
+            <tbody>
+              <tr><td data-i18n-html="s4.r1_1"><strong>Gross Receipts</strong> (Merchandise + Delivery/Fuel)</td><td>Sched C Line 1 / Form 1120 Line 1a</td><td data-i18n-html="s4.r1_3">Business Income &rarr; Gross Receipts or Sales <em>(excludes sales tax collected)</em></td></tr>
+              <tr><td data-i18n-html="s4.r2_1"><strong>Returns, Allowances &amp; Discounts</strong></td><td>Sched C Line 2 / Form 1120 Line 1b</td><td>Returns and Allowances</td></tr>
+              <tr><td data-i18n-html="s4.r3_1"><strong>Net Sales</strong></td><td>Sched C Line 3 / Form 1120 Line 1c</td><td data-i18n="s4.r3_3">Check figure</td></tr>
+              <tr><td data-i18n-html="s4.r4_1"><strong>Merchandise Purchases + Logistics COGS</strong></td><td>Form 1125-A Line 2 / Line 5</td><td data-i18n-html="s4.r4_3">Inventory &rarr; Purchases &amp; Freight/Customs Costs</td></tr>
+              <tr><td data-i18n-html="s4.r5_1"><strong>Matched COGS</strong></td><td>Form 1125-A Line 8 / Sched C Line 4</td><td data-i18n="s4.r5_3">Compare against TurboTax&rsquo;s calculated COGS</td></tr>
+              <tr><td data-i18n-html="s4.r6_1"><strong>Ending Inventory (Landed Value)</strong></td><td>Form 1125-A Line 7</td><td data-i18n="s4.r6_3">Inventory at End of Year</td></tr>
+              <tr><td data-i18n-html="s4.r7_1"><strong>Samples Expense &amp; Spoilage Loss</strong></td><td>Sched C Line 8 / Inventory Shrinkage</td><td data-i18n="s4.r7_3">Promotional Samples / Spoilage (avoid double-counting in Ending Inventory)</td></tr>
+              <tr><td data-i18n-html="s4.r8_1"><strong>Sales Tax Collected</strong></td><td data-i18n="s4.r8_2">Balance Sheet Liability</td><td data-i18n-html="s4.r8_3"><em>Not federal income</em> &mdash; reconcile with state sales tax filings</td></tr>
+            </tbody>
+          </table>
+        </article>
+
+        <!-- 5. BACKUPS & THEMES -->
+        <article class="glass-panel" id="backups">
+          <p class="section-kicker tech" style="margin-bottom:0.35rem;" data-i18n="s5.kicker">Section 5</p>
+          <h2 style="margin:0 0 1rem;font-family:var(--font-display);font-weight:500;" data-i18n="s5.title">Backups, Display Themes &amp; Legacy CSV Import</h2>
+          <ul class="sera-bullet-list" style="margin-top:0;">
+            <li data-i18n-html="s5.li1"><strong>Instant Database Backup:</strong> Open <strong>Settings &rarr; Legacy CSV Import &rarr; BACKUP SQLITE DATABASE FILE...</strong> anytime, or pair with our free <a href="install.html" style="color:var(--tech);text-decoration:underline;"><strong>SERA Backup Program</strong></a> for automatic overnight SHA-256 verified backups to an external SSD.</li>
+            <li data-i18n-html="s5.li2"><strong>Theme Customization:</strong> Open <strong>Settings &rarr; Display / Theme</strong> to switch between 4 built-in presets or customize window colors, cyan borders, corner rounding, and fonts.</li>
+            <li data-i18n-html="s5.li3"><strong>Read-Only Legacy CSV Importer:</strong> Import legacy 11-column or 13-column <code>allvi00.csv</code> and <code>allacct.csv</code> files safely without modifying original archive files.</li>
+          </ul>
+          <div class="guide-note" data-i18n-html="s5.note">
+            <strong>Need Offline Access?</strong> This exact User Guide is bundled right inside your Warehouse_Master installation folder (<code>Warehouse_Master_User_Guide.html</code>) and available from the Start Menu and inside the app.
+          </div>
+        </article>
+
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+  <script src="assets/js/i18n-pages.js?v=1.0.0"></script>
+  <script src="assets/js/i18n.js?v=1.0.0"></script>
+  <script src="assets/js/layout.js?v=1.1.0"></script>
+</body>
+</html>

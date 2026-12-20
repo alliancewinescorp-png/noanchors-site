@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Words — Prose, Essays &amp; Reflections | No Anchors</title>
+  <meta name="description" content="Read essays, reflections on retirement without anchors, windsurfing stories, travel notes, and thoughts on building free software." />
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
+  <meta name="theme-color" content="#090b0f" />
+  <link rel="canonical" href="https://noanchors.org/words.html" />
+  <link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg" />
+
+  <!-- Open Graph / Social Sharing -->
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="en_US" />
+  <meta property="og:locale:alternate" content="es_ES" />
+  <meta property="og:site_name" content="No Anchors" />
+  <meta property="og:title" content="Words — Prose &amp; Reflections | No Anchors" />
+  <meta property="og:description" content="Essays, travel logs, and stories from living without anchors." />
+  <meta property="og:url" content="https://noanchors.org/words.html" />
+  <meta property="og:image" content="https://noanchors.org/assets/img/bg-sunset.jpg" />
+  <meta property="og:image:alt" content="Silhouette facing a wide horizon at sunset — No Anchors Words" />
+
+  <!-- Twitter / X Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Words — Prose &amp; Reflections | No Anchors" />
+  <meta name="twitter:description" content="Essays, travel logs, and stories from living without anchors." />
+  <meta name="twitter:image" content="https://noanchors.org/assets/img/bg-sunset.jpg" />
+
+  <!-- Structured Data (JSON-LD Blog) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Blog",
+    "name": "No Anchors — Words",
+    "url": "https://noanchors.org/words.html",
+    "description": "Public prose, essays, and reflections from No Anchors.",
+    "inLanguage": ["en-US", "es"]
+  }
+  </script>
+
+  <link rel="stylesheet" href="assets/css/styles.css?v=1.3.0" />
+</head>
+<body data-page="words" data-i18n-page="words">
+  <div id="site-header"></div>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <p class="section-kicker" data-i18n="hero.kicker">Public Prose</p>
+        <h1 data-i18n-html="hero.h1"><span class="accent">W</span>ORDS</h1>
+        <p data-i18n="hero.desc">
+          Essays, travel notes, and thoughts from living without anchors.
+        </p>
+      </div>
+    </section>
+
+    <section class="section" style="padding-top:3rem;">
+      <div class="container">
+        <div class="toolbar">
+          <div class="pill-group" id="prose-filters" aria-label="Filter writings by category" data-i18n-aria="toolbar.filtersAria"></div>
+          <input type="search" id="prose-search" class="search-input" placeholder="Search writings..." data-i18n-placeholder="toolbar.searchPh" aria-label="Search writings" data-i18n-aria="toolbar.searchAria" />
+        </div>
+
+        <div class="prose-grid" id="prose-grid"></div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Focused Reader Modal -->
+  <div class="modal-backdrop" id="reader-modal" role="dialog" aria-modal="true" aria-labelledby="reader-title">
+    <article class="reader-modal">
+      <button type="button" class="modal-close" id="reader-close" aria-label="Close article" data-i18n-aria="modal.closeAria">&times;</button>
+      <div class="prose-meta" id="reader-meta" style="margin-bottom:0.6rem;"></div>
+      <h2 id="reader-title" style="margin:0;font-family:var(--font-display);font-size:clamp(1.6rem,3.5vw,2.3rem);font-weight:500;"></h2>
+      <div class="reader-body" id="reader-body"></div>
+    </article>
+  </div>
+
+  <div id="site-footer"></div>
+
+  <script src="assets/data/site-data.js?v=202612160600"></script>
+  <script src="assets/js/i18n-pages.js?v=1.0.0"></script>
+  <script src="assets/js/i18n.js?v=1.0.0"></script>
+  <script src="assets/js/layout.js?v=1.1.0"></script>
+  <script src="assets/js/main.js?v=1.2.0"></script>
+</body>
+</html>
