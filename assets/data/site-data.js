@@ -32,6 +32,11 @@ window.NO_ANCHORS_DATA = {
     cleanPdfAndroidApkUrl: 'https://github.com/alliancewinescorp-png/clean-pdf/releases/latest/download/ClearPDF-Android.apk',
     cleanPdfRepoUrl: 'https://github.com/alliancewinescorp-png/clean-pdf',
     cleanPdfVideoUrl: 'https://youtu.be/iPDQSztuomw',
+    // Hosted ClearBudget downloads (v1.0.0 — Windows .exe, Android .apk & GitHub Repo):
+    clearBudgetVersion: 'v1.0.0',
+    clearBudgetExeUrl: 'https://github.com/alliancewinescorp-png/clear-budget/releases/latest/download/ClearBudget-Windows.exe',
+    clearBudgetAndroidApkUrl: 'https://github.com/alliancewinescorp-png/clear-budget/releases/latest/download/ClearBudget-Android.apk',
+    clearBudgetRepoUrl: 'https://github.com/alliancewinescorp-png/clear-budget',
     // Stripe coffee donation link (used on Apps & Utilities + product pages):
     coffeeUrl: 'https://buy.stripe.com/3cI9AT0Pv8gs7Sv2ai8IU00'
   },
@@ -2435,6 +2440,33 @@ window.NO_ANCHORS_DATA = {
         'v1.1.0 — Optional Password-Secured Legal PDF (AES-256 Provider/Recipient passwords, attached Driver\'s License or Passport Photo ID certificate, ECDSA P-256 tamper-evident verification chain & Verify tab) + instant English / Español UI switcher across Windows & Android.',
         'v1.0.1 — Live Android .apk release (EXIF auto-orientation on camera scans, live tap-to-position signatures), evergreen GitHub Releases + Scoop/Winget support, and official YouTube overview.',
         'v1.0.0 — Standalone browser-free Windows portable executable (ClearPDF.exe) with all 5 PDF tools and live Zero-Network Proof audit.'
+      ]
+    },
+    {
+      id: 'clear-budget',
+      monogram: 'CB',
+      name: 'ClearBudget',
+      category: 'utilities',
+      version: 'v1.0.0',
+      license: 'Freeware (Open Source)',
+      platform: 'Windows 10 / 11 (Portable .exe) + Native Android (.apk)',
+      size: '25.1 MB (Windows .exe) + Android .apk',
+      tagline: 'Own your financial numbers. 100% offline, zero-cloud, zero-cookie personal budget, P/L statement, 4-category cash tracker, and statement verifier.',
+      highlights: [
+        '100% local JSON vault — zero bank logins, zero Plaid, zero cloud servers, zero cookies, and zero subscriptions',
+        'Full Profit & Loss Budget Sheet (Monthly, YTD, Annual) with category drill-down editing & CSV export',
+        'Tracks 4 Cash categories individually (Cash in Hand, Cash in Bank, Cash in Brokerage, Cash in IRA) + separate Brokerage & IRA stock trades'
+      ],
+      features: [
+        'Portable standalone Windows .exe (25.1 MB) + Native Android Kotlin .apk with optional private Home Wi-Fi LAN sync (RFC-1918 private router IPs only)',
+        'Budget Sheet with Projected vs. Actual vs. Over/Under across Income, Fixed/Recurring Monthly Expenses, and Regular Expense groups (General, Taxes, Insurance, Home, Vehicle)',
+        'Combined View All Expenses (Cash / CC / Debit / Bank / Brokerage / IRA) sortable by Date, Type, or Category + automatic Bank & Credit Card CSV/OFX statement verification',
+        'Auto-monthly recurring regular expenses (e.g., Health Insurance / Medicare) and multi-frequency Fixed Expenses (Weekly through Annually) with zero double-counting',
+        'Built-in 100% offline Windows receipt OCR scanner (zero bytes uploaded), private multi-user profiles, and customizable SERA dark/light display themes'
+      ],
+      downloadUrl: 'clear-budget.html',
+      changelog: [
+        'v1.0.0 — Standalone Windows portable executable (ClearBudget-Windows.exe) and Native Android APK (ClearBudget-Android.apk) with P/L Budget Sheet, 4 Cash categories, Brokerage & IRA stock tracking, offline receipt OCR, and private Home Wi-Fi sync.'
       ]
     }
   ]

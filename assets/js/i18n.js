@@ -423,6 +423,16 @@
           'Censura Real Quemando Píxeles (200 DPI) — destruye físicamente el texto oculto seleccionable debajo de los cuadros negros',
           '6 herramientas integradas: Organizar y Unir, Censura Real, Firma y Sello Legal, Comprimir y Limpiar Metadatos, Escanear a PDF y Verificar y Seguridad (EN / ES)'
         ]
+      },
+      'clear-budget': {
+        license: 'Gratuito (Código Abierto)',
+        platform: 'Windows 10 / 11 (.exe Portátil) + Android Nativo (.apk)',
+        tagline: 'Dueño de tus números. Presupuesto personal 100% local, sin nube y sin cookies con hoja P/L, 4 categorías de efectivo y conciliación de estados de cuenta.',
+        highlights: [
+          '100% bóveda JSON local — sin credenciales bancarias, sin Plaid, sin nube, sin cookies y sin suscripciones',
+          'Hoja de Presupuesto P/L completa (Mensual, YTD y Anual) con desglose editable por categoría y exportación CSV',
+          '4 categorías de efectivo individuales (Mano, Banco, Corretaje e IRA) + compras/ventas de acciones separadas para Corretaje e IRA'
+        ]
       }
     },
 
