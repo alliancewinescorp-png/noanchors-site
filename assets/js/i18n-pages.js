@@ -2,6 +2,12 @@
  * NO ANCHORS — Static Page Spanish Translations (ES)
  * English text remains directly in the HTML markup for SEO & zero-JS fallback.
  */
+const SHARED_PREAPP_NOTICE_ES = {
+  'notice.heading': '&#9888;&#65039; AVISO DE PRIVACIDAD Y AVISO LEGAL',
+  'notice.privacy': '<strong>1) AVISO DE PRIVACIDAD:</strong> Este sitio/utilidad/app NO mantiene NINGÚN registro de direcciones IP, documentos firmados, cookies ni ninguna otra utilidad de rastreo/cookies/píxeles.',
+  'notice.legal': '<strong>2) AVISO LEGAL:</strong> El uso de las aplicaciones ClearPDF, y/o Warehouse_Master, y/o ClearBudget, y/o SERA Backup, y/o de cualquier utilidad web de noanchors.org es responsabilidad exclusiva del usuario, y se utiliza bajo el propio riesgo y responsabilidad del usuario. Una vez utilizadas todas y cada una de las utilidades de noanchors.org, se recomienda que todos los materiales empleados al usar cualquiera de las apps o utilidades web gratuitas de noanchors.org se guarden en su propio dispositivo. El sitio web noanchors.org y/o su propietario no guardan ningún dato del usuario, ni rastrean ni mantienen ningún registro de uso. El sitio web noanchors.org, Y/O su propietario, Y/O cualquiera de sus apps/utilidades rechazan toda responsabilidad y/o obligación fiscal, y/o judicial, y/o civil que pudiera derivarse del uso de cualquiera de las utilidades y/o apps gratuitas de noanchors.org.'
+};
+
 window.NO_ANCHORS_PAGE_I18N = {
   /* ===========================
      HOME (index.html)
@@ -157,6 +163,7 @@ window.NO_ANCHORS_PAGE_I18N = {
      APPS DIRECTORY (apps.html)
      =========================== */
   apps: {
+    ...SHARED_PREAPP_NOTICE_ES,
     __title__: 'Apps Gratuitas para Windows y Utilidades de Escritorio — No Anchors',
     __description__: 'Descarga utilidades gratuitas y ligeras para Windows 10 y Windows 11 — herramientas de respaldo, productividad y software libre sin anuncios ni suscripciones.',
     'hero.kicker': 'Directorio de Software &bull; 100% Gratuito',
@@ -235,6 +242,7 @@ window.NO_ANCHORS_PAGE_I18N = {
      SERA BACKUP (install.html)
      =========================== */
   install: {
+    ...SHARED_PREAPP_NOTICE_ES,
     __title__: 'SERA Backup Program — Deja de Alquilar Tu Vida Digital | No Anchors',
     __description__: 'Tus datos, tus discos, tus decisiones. Respaldo y restauración gratuitos para Windows 10/11 con verificación SHA-256 y sincronización de fotos móvil por Wi-Fi local. Sin suscripciones, anuncios ni rastreo.',
     'hero.acronym': '<span class="sera-cap-blue">S</span>eguro <span class="sera-dot">&middot;</span> <span class="sera-cap">E</span>ficiente <span class="sera-dot">&middot;</span> <span class="sera-cap-blue">R</span>espaldo <span class="sera-dot">&middot;</span> <span class="sera-cap">A</span>rchivo',
@@ -328,6 +336,7 @@ window.NO_ANCHORS_PAGE_I18N = {
      WAREHOUSE_MASTER (warehouse-master.html)
      =========================== */
   'warehouse-master': {
+    ...SHARED_PREAPP_NOTICE_ES,
     __title__: 'Warehouse_Master — ERP Gratuito Local de Inventario, Ventas y Almacén | No Anchors',
     __description__: 'ERP gratuito y local para Windows 10/11 diseñado para mayoristas, distribuidores y pequeños negocios familiares. Base de datos SQLite, escaneo UPC/QR, facturación por niveles, costo puesto en almacén (COGS), reloj de empleados y exportaciones a QuickBooks e impuestos IRS — $0 para siempre.',
     'hero.acronym': '<span class="sera-cap-blue">I</span>nventario <span class="sera-dot">&middot;</span> <span class="sera-cap">V</span>entas y Facturación <span class="sera-dot">&middot;</span> <span class="sera-cap-blue">U</span>PC / QR <span class="sera-dot">&middot;</span> <span class="sera-cap">C</span>osto Puesto (COGS)',
@@ -434,6 +443,7 @@ window.NO_ANCHORS_PAGE_I18N = {
      WAREHOUSE_MASTER GUIDE (warehouse-master-guide.html)
      =========================== */
   'warehouse-master-guide': {
+    ...SHARED_PREAPP_NOTICE_ES,
     __title__: 'Guía de Usuario de Warehouse_Master — Instalación, Escáneres UPC/QR y QuickBooks/TurboTax | No Anchors',
     __description__: 'Instrucciones paso a paso para Warehouse_Master: instalación, flujo diario de almacén, conexión de escáneres UPC y QR 2D, y exportación a QuickBooks Desktop (.IIF), QuickBooks Online (.CSV) y TurboTax / IRS Form 1125-A.',
     'hero.kicker': 'Warehouse_Master v1.0.0 &bull; Documentación',
@@ -535,6 +545,7 @@ window.NO_ANCHORS_PAGE_I18N = {
      CLEAN PDF (clean-pdf.html)
      =========================== */
   'clean-pdf': {
+    ...SHARED_PREAPP_NOTICE_ES,
     __title__: 'Clean PDF — Estudio PDF 100% Sin Navegador y Sin Red | No Anchors',
     __description__: 'Cero datos para nadie, punto. Clean PDF es un estudio PDF 100% gratuito, sin navegador, sin WebView y sin red para Windows y Android: organiza, censura quemando píxeles, firma con sello legal, limpia metadatos, comprime y escanea.',
     'hero.acronym': '<span class="sera-cap-blue">O</span>rganizar <span class="sera-dot">&middot;</span> <span class="sera-cap">C</span>ensura Real <span class="sera-dot">&middot;</span> <span class="sera-cap-blue">F</span>irma y Sello Legal <span class="sera-dot">&middot;</span> <span class="sera-cap">L</span>impiar Metadatos <span class="sera-dot">&middot;</span> <span class="sera-cap-blue">E</span>scanear <span class="sera-dot">&middot;</span> <span class="sera-cap">V</span>erificar',
