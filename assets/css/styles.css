@@ -2776,6 +2776,22 @@ html.touch-parallax .parallax-section {
   color: #fff;
 }
 
+.footer-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.45rem 0.9rem;
+}
+
+.footer-hits {
+  font-size: 0.78rem;
+  color: var(--text-dim);
+  opacity: 0.72;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: 0.03em;
+  white-space: nowrap;
+}
+
 /* ===========================
    WAREHOUSE_MASTER PRODUCT PAGE
    =========================== */

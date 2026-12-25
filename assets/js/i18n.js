@@ -56,6 +56,7 @@
       'nav.mobileAria': 'Mobile navigation',
       'nav.langSwitchAria': 'Switch language',
       'footer.copy': '© {year} No Anchors — Personal Archive & Free Utilities.',
+      'footer.hits': 'Page hits: {count}',
 
       // Howl contact form
       'howl.sent': 'Message sent — thanks for reaching out!',
@@ -170,6 +171,7 @@
       'nav.mobileAria': 'Navegación móvil',
       'nav.langSwitchAria': 'Cambiar idioma',
       'footer.copy': '© {year} No Anchors — Archivo Personal y Utilidades Gratuitas.',
+      'footer.hits': 'Visitas: {count}',
 
       // Howl contact form
       'howl.sent': '¡Mensaje enviado — gracias por escribir!',

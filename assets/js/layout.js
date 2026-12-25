@@ -1,12 +1,62 @@
 /**
  * Shared Header (Desktop + Spinning Earth Mobile Drawer + EN/ES Switcher) & Footer
- * Replaces legacy iframe menus with clean, responsive, zero-dependency markup.
+ * Includes subtle privacy-first per-page hit counter (zero cookies, zero third-party tracking).
  */
 (function () {
   const page = document.body.dataset.page || 'home';
   const I18N = window.NO_ANCHORS_I18N;
   const t = (key, vars) => (I18N ? I18N.t(key, vars) : key);
   const getLang = () => (I18N ? I18N.getLang() : 'en');
+
+  const HITS_API_URL =
+    (window.NO_ANCHORS_DATA && window.NO_ANCHORS_DATA.site && window.NO_ANCHORS_DATA.site.hitsApiUrl) ||
+    'https://noanchors-hits.alliancewinescorp.workers.dev';
+
+  let cachedHits = null;
+
+  function resolveHitPageKey() {
+    const raw = (document.body && document.body.dataset.i18nPage) || '';
+    if (raw && /^[a-z0-9-]{1,40}$/.test(raw)) return raw;
+    const file = (window.location.pathname.split('/').pop() || 'index.html')
+      .replace(/\.html?$/i, '')
+      .toLowerCase();
+    if (!file || file === 'index') return 'home';
+    return file.replace(/[^a-z0-9-]/g, '-').slice(0, 40) || 'home';
+  }
+
+  function formatHitsHtml() {
+    if (cachedHits === null) return '';
+    const lang = getLang();
+    const formatted = Number(cachedHits).toLocaleString(lang === 'es' ? 'es-ES' : 'en-US');
+    return `<span class="footer-hits" id="site-page-hits" aria-live="polite">&middot; ${t('footer.hits', { count: formatted })}</span>`;
+  }
+
+  function updateHitsBadge() {
+    const host = document.getElementById('site-page-hits-wrap');
+    if (host) host.innerHTML = formatHitsHtml();
+  }
+
+  function recordPageHit() {
+    if (window.location.protocol === 'file:') return;
+    const hitKey = resolveHitPageKey();
+    if (!hitKey || hitKey === 'private' || hitKey === 'setup') return;
+
+    fetch(`${HITS_API_URL}/hit?page=${encodeURIComponent(hitKey)}`, {
+      method: 'POST',
+      mode: 'cors',
+      credentials: 'omit'
+    })
+      .then((res) => (res.ok ? res.json() : null))
+      .then((data) => {
+        if (data && typeof data.hits === 'number') {
+          cachedHits = data.hits;
+          updateHitsBadge();
+        }
+      })
+      .catch(() => {
+        // Silently stay hidden if offline or blocked
+      });
+  }
 
   function renderLayout() {
     const lang = getLang();
@@ -98,7 +148,10 @@
       footerHost.innerHTML = `
         <footer class="site-footer">
           <div class="container footer-inner">
-            <div>${t('footer.copy', { year })}</div>
+            <div class="footer-meta">
+              <span>${t('footer.copy', { year })}</span>
+              <span id="site-page-hits-wrap">${formatHitsHtml()}</span>
+            </div>
             <div class="footer-links">
               <a href="words.html">${t('nav.words')}</a>
               <a href="gallery.html">${t('nav.gallery')}</a>
@@ -126,5 +179,6 @@
   });
 
   renderLayout();
+  recordPageHit();
   window.addEventListener('noanchors:langchange', renderLayout);
 })();
