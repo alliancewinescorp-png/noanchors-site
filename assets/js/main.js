@@ -918,13 +918,17 @@
         .map((rawApp) => {
           const app = I18N ? I18N.translateApp(rawApp) : rawApp;
           const bullets = app.highlights && app.highlights.length ? app.highlights : (app.features || []).slice(0, 3);
+          const verClean = String(app.version || '').replace(/^v/i, '');
+          const isEs = (I18N && typeof I18N.getLang === 'function' && I18N.getLang() === 'es');
+          const verLbl = isEs ? 'Versión:' : 'Version:';
+          const updLbl = isEs ? 'Última actualización:' : 'Last Updated:';
           return `
           <article class="app-card app-directory-card">
             <div class="app-top">
               <div class="app-icon" aria-hidden="true">${app.monogram}</div>
               <div class="app-badges">
                 <span class="chip chip-free">${app.license}</span>
-                <span class="chip chip-ver">${app.version}</span>
+                <span class="chip chip-ver">${verLbl} ${verClean}</span>
               </div>
             </div>
             <div>
@@ -938,6 +942,7 @@
             }
             <div class="app-specs">
               <span><strong>${t('apps.runsOn')}</strong> ${app.platform}</span>
+              ${app.lastUpdated ? `<span><strong>${updLbl}</strong> ${app.lastUpdated}</span>` : ''}
             </div>
             <div class="app-actions">
               <a href="${app.pageUrl || app.downloadUrl}" class="btn btn-tech">${t('apps.learnMore')}</a>
