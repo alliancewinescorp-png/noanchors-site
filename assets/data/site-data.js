@@ -2450,7 +2450,7 @@ window.NO_ANCHORS_DATA = {
       monogram: 'CB',
       name: 'ClearBudget',
       category: 'utilities',
-      version: '1.0.9',
+      version: '1.0.10',
       lastUpdated: 'Dec 27, 2026',
       license: 'Freeware (Open Source)',
       platform: 'Windows 10 / 11 (Portable .exe) + Native Android (.apk)',
