@@ -33,7 +33,7 @@ window.NO_ANCHORS_DATA = {
     cleanPdfRepoUrl: 'https://github.com/alliancewinescorp-png/clean-pdf',
     cleanPdfVideoUrl: 'https://youtu.be/iPDQSztuomw',
     // Hosted ClearBudget downloads (v1.0.0 — Windows .exe, Android .apk & GitHub Repo):
-    clearBudgetVersion: 'v1.0.15',
+    clearBudgetVersion: 'v1.0.16',
     clearBudgetExeUrl: 'https://github.com/alliancewinescorp-png/clear-budget/releases/latest/download/ClearBudget-Windows.exe',
     clearBudgetAndroidApkUrl: 'https://github.com/alliancewinescorp-png/clear-budget/releases/latest/download/ClearBudget-Android.apk',
     clearBudgetRepoUrl: 'https://github.com/alliancewinescorp-png/clear-budget',
@@ -2450,7 +2450,7 @@ window.NO_ANCHORS_DATA = {
       monogram: 'CB',
       name: 'ClearBudget',
       category: 'utilities',
-      version: '1.0.15',
+      version: '1.0.16',
       lastUpdated: 'Dec 28, 2026',
       license: 'Freeware (Open Source)',
       platform: 'Windows 10 / 11 (Portable .exe) + Native Android (.apk)',
