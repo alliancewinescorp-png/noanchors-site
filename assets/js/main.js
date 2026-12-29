@@ -1091,16 +1091,28 @@
     let shuffle = false;
 
     const getFormat = (file) => (file.split('.').pop() || 'MP3').toUpperCase();
+    const getNote = (tr) => {
+      if (!tr || (!tr.note && !tr.noteEs)) return '';
+      const lang = (I18N && typeof I18N.getLang === 'function' ? I18N.getLang() : document.documentElement.lang) || 'en';
+      return lang.startsWith('es') ? (tr.noteEs || tr.note || '') : (tr.note || tr.noteEs || '');
+    };
+    const noteEl = document.getElementById('now-playing-note');
 
     const syncDeckLabels = () => {
       btnPlay.textContent = currentIndex >= 0 && !audio.paused ? t('music.pause') : t('music.play');
       btnShuffle.textContent = shuffle ? t('music.shuffleOn') : t('music.shuffleOff');
       if (currentIndex < 0) {
         titleEl.textContent = t('music.selectTrack');
+        if (noteEl) { noteEl.textContent = ''; noteEl.style.display = 'none'; }
         counterEl.textContent = t('music.tracksReady', { count: allTracks.length });
       } else {
         const track = allTracks[currentIndex];
         const fmt = getFormat(track.file);
+        const noteText = getNote(track);
+        if (noteEl) {
+          noteEl.textContent = noteText;
+          noteEl.style.display = noteText ? 'block' : 'none';
+        }
         counterEl.textContent = t('music.trackCounter', {
           num: currentIndex + 1,
           total: allTracks.length,
@@ -1119,6 +1131,11 @@
       const fmt = getFormat(track.file);
       audio.src = src;
       titleEl.textContent = track.title;
+      const noteText = getNote(track);
+      if (noteEl) {
+        noteEl.textContent = noteText;
+        noteEl.style.display = noteText ? 'block' : 'none';
+      }
       counterEl.textContent = t('music.trackCounter', {
         num: trackIdx + 1,
         total: allTracks.length,
@@ -1178,11 +1195,13 @@
       trackListEl.innerHTML = filtered
         .map((tr) => {
           const fmt = getFormat(tr.file);
+          const noteText = getNote(tr);
           return `
           <div class="track-row${tr.index === currentIndex ? ' playing' : ''}" data-index="${tr.index}" role="listitem" tabindex="0">
             <span class="track-num">${tr.index + 1}</span>
             <span class="track-info">
               <span class="track-title" style="display:block;">${tr.title}</span>
+              ${noteText ? `<span class="track-note" style="display:block;font-size:0.82rem;color:var(--text-muted);margin:2px 0;">${noteText}</span>` : ''}
               <span class="track-size">${fmt} &bull; ${tr.size}</span>
             </span>
             <a href="${baseUrl + tr.file}" download="${tr.file}" target="_blank" rel="noopener" class="track-dl" title="${t('music.downloadTitle', { title: tr.title, fmt })}" aria-label="${t('music.downloadAria', { title: tr.title })}">&#8595;</a>

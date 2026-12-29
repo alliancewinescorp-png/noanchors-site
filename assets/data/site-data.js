@@ -42,6 +42,13 @@ window.NO_ANCHORS_DATA = {
   },
 
   music: [
+    {
+      title: '33 Days',
+      file: '33-days.mp3',
+      size: '7.72 MB',
+      note: 'Recorded on Day 33 of the 2020 COVID lockdown.',
+      noteEs: 'Grabado en el día 33 del confinamiento por COVID en 2020.'
+    },
     { title: 'Nova Sighted', file: 'nova-sighted.mp3', size: '3.85 MB' },
     { title: 'LW', file: 'lw.mp3', size: '3.62 MB' },
     { title: 'Castaway', file: 'castaway.mp3', size: '3.95 MB' },

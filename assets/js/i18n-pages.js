@@ -61,7 +61,7 @@ window.NO_ANCHORS_PAGE_I18N = {
     'gal.foodTitle': 'Comida',
     'gal.foodSub': 'Mesas, sabores y amigos',
     'gal.musicTitle': 'Mi Música',
-    'gal.musicSub': '51 temas y grabaciones originales',
+    'gal.musicSub': '52 temas y grabaciones originales',
     'gal.paintingsTitle': 'Mis Óleos',
     'gal.paintingsSub': '11 obras originales sobre lienzo',
 
