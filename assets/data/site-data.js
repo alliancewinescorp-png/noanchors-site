@@ -2454,6 +2454,7 @@ window.NO_ANCHORS_DATA = {
     },
     {
       id: 'clear-budget',
+      hidden: true,
       monogram: 'CB',
       name: 'ClearBudget',
       category: 'utilities',

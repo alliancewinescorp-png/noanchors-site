@@ -909,7 +909,7 @@
     };
 
     const renderApps = () => {
-      const items = DATA.apps.filter((a) => activeCat === 'all' || a.category === activeCat);
+      const items = DATA.apps.filter((a) => !a.hidden && (activeCat === 'all' || a.category === activeCat));
       if (!items.length) {
         appsGrid.innerHTML = `<p style="color:var(--text-muted)">${t('apps.empty')}</p>`;
         return;
